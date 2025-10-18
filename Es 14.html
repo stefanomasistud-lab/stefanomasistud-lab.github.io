@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>calcola area</title>
+    </head>
+    <body>
+        <p>lato 1(m2):</p>
+        <input type="number" id="lat1">
+        <p>lato 2(m2):</p>
+        <input type="number" id="lat2">
+        <button onclick="Calcola()">Calcola area</button>
+        <p id="risultato"> </p>
+
+        <script>
+            let lato1,lato2,area
+
+            function Calcola(){
+                lato1 = document.getElementById("lat1").value;
+                lato2 = document.getElementById("lat2").value;
+                if ((lato1 > 0) && (lato2 > 0)){
+                    area=lato1*lato2;
+                    document.getElementById("risultato").innerHTML = "L' area del rettangolo e': " + area.toFixed("2") + " m2";
+                }else{
+                    alert("ERRORE: Valori errati. Potresti non mettere delle misure impossibili per i lati di un rettangolo, grazie");
+                }
+            }
+        </script>
+    </body>
+</html>

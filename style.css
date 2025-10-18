@@ -1,0 +1,141 @@
+body{
+    background-color:aquamarine;
+}
+
+header{
+    background-image:url('eyes.jpg');
+    height:485px;
+    width:100%;
+    background-repeat:no-repeat;
+    background-position:center;
+    scale:132%;
+    margin-top:75px;
+}
+
+.CenterText{
+    position:absolute;
+    color:white;
+    text-align:center;
+    top:45%;
+    left:30%;
+    font-size:50px;
+}
+
+nav{
+    background-color:blueviolet;
+    height:50px;
+    width:100%;
+    float:left;
+}
+
+nav ul{
+    text-align:center;
+    list-style:none;
+    list-style-type:none;
+}
+
+nav ul li{
+    color:white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    margin-left: 20px;
+    display:inline;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    text-decoration:underline;
+}
+
+.aside_rail{
+    height:fit-content;
+    width:15%;
+    margin-top:85px;
+    float:right;
+}
+
+aside{
+    background-color:blueviolet;
+    height:220px;
+    width:100%;
+    position:sticky;
+    bottom:0;
+    float:right;
+}
+
+aside h2{
+    color:white;
+    text-align:center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+aside ul{
+    text-align:left;
+    list-style:none;
+}
+
+aside ul li{
+    color:white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+aside ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+aside ul li a:hover{
+    text-decoration:underline;
+}
+
+footer{
+    margin-top: 20px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    background-color:darkcyan;
+    float:left;
+    color:white;
+    text-align:center;
+    width:100%;
+}
+
+.main_doc{
+    height:fit-content;
+    width:85%;
+    margin-top:85px;
+    float:left;
+}
+
+#bio{
+    height:100px;
+    width:75%;
+    text-align:left;
+}
+
+#eredita{
+    height:100px;
+    width:75%;
+    text-align:left;
+}
+
+#mistero{
+    height:100px;
+    width:75%;
+    text-align:left;
+}
+
+#contatti{
+    height:100px;
+    width:75%;
+    text-align:left;
+}
